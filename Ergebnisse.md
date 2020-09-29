@@ -1,0 +1,5 @@
+* Eavesdropping: [Video](https://github.com/Julian9619/security-attacks-fp/blob/master/Videos/eavesdropping2_Trim.mp4)
+* Integrity: [Video](https://github.com/Julian9619/security-attacks-fp/blob/master/Videos/Attack-Integrity_Trim.mp4)
+* Integrity: durch Arbitration [Video](https://github.com/Julian9619/security-attacks-fp/blob/master/Videos/Attack-Integrity-arbitration_Trim.mp4)
+* DOS: [Video](https://github.com/Julian9619/security-attacks-fp/blob/master/Videos/Attack-DOS_Trim.mp4)
+* Privilege Escalation: [Video](https://github.com/Julian9619/security-attacks-fp/blob/master/Videos/Attack-PrivilegeEscalation_Trim.mp4) 
