@@ -1,0 +1,1 @@
+Dieses Wiki soll dabei helfen sich in dem Repo besser zu recht zu finden und unser Ergebnisse besser nachvollziehen zu können.
